@@ -1,0 +1,15 @@
+{
+  "name": "Clarisa Rozenbaum",
+  "short_name": "Clarisa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#2f7b74",
+  "icons": [
+    {
+      "src": "/img/clarisa-avatar.jpg",
+      "sizes": "128x128",
+      "type": "image/jpeg"
+    }
+  ]
+}
